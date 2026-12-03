@@ -95,6 +95,21 @@
           </div>
         </article>
 
+        <article class="card" data-likes="0">
+          <button class="card-open" type="button" data-dialog="project-cryogenic-dialog" aria-label="Open details for Root-cause analysis of cryogenic product losses"></button>
+          <div class="card-overview">
+            <div class="card-copy">
+              <span class="project-type">Process improvement</span>
+              <h3>Root-cause analysis of cryogenic product losses</h3>
+              <p class="summary">A Six Sigma project that traced unexplained product losses across an industrial distribution system, identified equipment-related root causes and validated corrective actions under real operating conditions.</p>
+              <div class="meta">
+                <div class="tags" aria-label="Tags"><span class="tag">Optimization</span><span class="tag" data-tone="neutral">Lean Six Sigma</span></div>
+                <button class="like" type="button" aria-label="Like this project" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="count">0</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
         <article class="card retail-forecasting-card" data-likes="0">
           <button class="card-open" type="button" data-dialog="project-retail-dialog" aria-label="Open details for Retail cold-start forecasting with a two-week update"></button>
           <div class="card-overview">
@@ -196,7 +211,7 @@
             <div class="card-copy">
               <span class="project-type">Process automation</span>
               <h3>Automated customer document delivery with RPA</h3>
-              <p class="summary">A Power Automate workflow that prepared and sent client-specific financial documents, replacing an outsourced service and saving ~USD 14K/year.</p>
+              <p class="summary">A Power Automate workflow that prepared and sent client-specific financial documents, replacing an outsourced service and delivering five-figure annual savings.</p>
               <div class="meta">
                 <div class="tags" aria-label="Tags"><span class="tag">Automation</span><span class="tag">RPA</span><span class="tag">Business Impact</span></div>
                 <button class="like" type="button" aria-label="Like this project" aria-pressed="false">
@@ -224,7 +239,7 @@
           </div>
         </article>
       </div>
-      <p class="sr-only" id="project-count" aria-live="polite">10 projects shown</p>
+      <p class="sr-only" id="project-count" aria-live="polite">11 projects shown</p>
     </section>
 
     <section class="illustrations shell" id="illustrations" aria-labelledby="illustrations-title">
@@ -469,6 +484,59 @@
       </div>
     </dialog>
 
+    <dialog class="project-dialog" id="project-cryogenic-dialog" aria-labelledby="project-cryogenic-title">
+      <div class="dialog-inner">
+        <div class="dialog-top">
+          <div>
+            <span class="project-type">Process improvement</span>
+            <h3 id="project-cryogenic-title">Root-cause analysis of cryogenic product losses</h3>
+            <p class="dialog-summary">A Six Sigma project that traced unexplained product losses across an industrial distribution system, identified equipment-related root causes and validated corrective actions under real operating conditions.</p>
+            <div class="tags dialog-tags" aria-label="Tags"><span class="tag">Optimization</span><span class="tag" data-tone="neutral">Lean Six Sigma</span></div>
+          </div>
+          <button class="dialog-close" type="button" aria-label="Close project details">×</button>
+        </div>
+        <div class="cryogenic-details">
+          <div class="cryogenic-column">
+            <div class="detail-block">
+              <h4>Goal</h4>
+              <p>Identify and eliminate the <strong>root cause</strong> of unexplained product losses across the liquid industrial gas distribution process, from production to customer-site storage.</p>
+            </div>
+            <div class="detail-block">
+              <h4>Challenges</h4>
+              <ul>
+                <li>Multiple potential sources of product loss across production, transportation, product transfer and storage.</li>
+                <li>Limited measurement points across the distribution process.</li>
+                <li>Competing hypotheses among stakeholders regarding the origin of the losses.</li>
+                <li>High equipment maintenance costs requiring economic justification before intervention.</li>
+              </ul>
+              <img class="dmaic-cycle" src="/src/assets/cryogenic/dmaic-cycle.png" alt="Six Sigma DMAIC cycle: Define, Measure, Analyze, Improve and Control" width="240" height="240" loading="lazy">
+            </div>
+          </div>
+          <div class="cryogenic-column">
+            <div class="detail-block">
+              <h4>Approach</h4>
+              <ul>
+                <li>Investigation following the Six Sigma <strong>DMAIC methodology</strong>.</li>
+                <li>Mapped the end-to-end physical process, identifying measurement points and potential failure sources.</li>
+                <li>Analyzed product mass balances across process stages to <strong>isolate</strong> where losses occurred.</li>
+                <li>Systematically evaluated competing hypotheses, including transfer-related losses, venting during transportation and customer-site equipment conditions.</li>
+                <li>Identified insufficient maintenance of customer-site cryogenic storage tanks as the primary root cause.</li>
+                <li>Conducted a cost-benefit analysis to prioritize maintenance interventions.</li>
+                <li>Evaluated post-maintenance performance to verify the effectiveness of the corrective action.</li>
+              </ul>
+            </div>
+            <div class="detail-block">
+              <h4>Results</h4>
+              <ul>
+                <li>Identified and validated the root cause of unexplained product losses, challenging initial assumptions through data-driven investigation.</li>
+                <li>Achieved a substantial reduction in product losses and established an economically justified approach to prioritizing equipment maintenance.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
     <dialog class="project-dialog" id="project-two-dialog" aria-labelledby="project-two-title">
       <div class="dialog-inner">
         <div class="dialog-top">
@@ -574,7 +642,7 @@
           <div>
             <span class="project-type">Process automation</span>
             <h3 id="project-five-title">Automated customer document delivery with RPA</h3>
-            <p class="dialog-summary">A Power Automate workflow that prepared and sent client-specific financial documents, replacing an outsourced service and saving ~USD 14K/year.</p>
+            <p class="dialog-summary">A Power Automate workflow that prepared and sent client-specific financial documents, replacing an outsourced service and delivering five-figure annual savings.</p>
             <div class="tags dialog-tags" aria-label="Tags"><span class="tag">Automation</span><span class="tag">RPA</span><span class="tag">Business Impact</span></div>
           </div>
           <button class="dialog-close" type="button" aria-label="Close project details">×</button>
@@ -588,7 +656,7 @@
           <div class="detail-block"><h4>Goal</h4><p>Automate the preparation and delivery of invoices, purchase orders and other client-required documents while reducing work performed by an external provider.</p></div>
           <div class="detail-block"><h4>Challenges</h4><ul><li>Each client required a different combination of documents</li><li>Purchase orders had to follow specific folder, filename and date conventions</li><li>Document preparation involved Finance, Sales and outsourced Customer Operations teams across multiple national branches</li><li>Special client cases remained outside the automation scope</li></ul></div>
           <div class="detail-block"><h4>Approach</h4><ul><li>Built the company’s first RPA workflow of this type using Power Automate, with a human-in-the-loop starting step</li><li>Implemented the solution in two phases</li></ul></div>
-          <div class="detail-block"><h4>Business Value</h4><ul><li>~USD 14K/year in savings by replacing an outsourced document-delivery service</li><li>Standardized document handling across national branches</li></ul></div>
+          <div class="detail-block"><h4>Business Value</h4><ul><li>Five-figure annual savings by replacing an outsourced document-delivery service</li><li>Standardized document handling across national branches</li></ul></div>
         </div>
       </div>
     </dialog>

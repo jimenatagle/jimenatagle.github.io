@@ -566,6 +566,26 @@ html[data-theme="dark"] :is(.tag, .filter-swatch)[data-tone="neutral"] { color: 
 }
 .dialog-close:hover { color: var(--coral); border-color: var(--coral); }
 .dialog-tags { margin-top: 18px; }
+.cryogenic-details {
+  display: flex;
+  gap: 28px;
+  padding-top: 30px;
+}
+.cryogenic-column {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 28px;
+  min-width: 0;
+}
+.dmaic-cycle {
+  display: block;
+  width: 240px;
+  max-width: 100%;
+  height: auto;
+  margin: 28px auto 0;
+  border-radius: 8px;
+}
 .compound-dialog { width: min(1440px, calc(100% - 32px)); }
 .compound-dialog .dialog-top > div { flex: 1; min-width: 0; }
 .compound-dialog .dialog-top h3,
@@ -874,6 +894,7 @@ footer { border-top: 1px solid var(--line); }
   .card:nth-child(odd) { border-right: 0; }
   .detail-grid { grid-template-columns: 1fr; }
   .project-dialog .detail-grid { grid-template-columns: 1fr; }
+  .cryogenic-details { flex-direction: column; }
   .ga-dialog-body { grid-template-columns: 1fr; }
   .ga-dialog-body .ga-visual { grid-row: 1; }
   .sfm-dialog-body { grid-template-columns: 1fr; }

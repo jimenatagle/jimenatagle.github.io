@@ -6,6 +6,7 @@ const projectGrid = document.querySelector(".project-grid");
 const projectOrder = [
   "project-nine-dialog",
   "project-one-dialog",
+  "project-cryogenic-dialog",
   "project-retail-dialog",
   "project-eight-dialog",
   "project-four-dialog",
@@ -50,7 +51,7 @@ const tagTones = {
 };
 
 document.querySelectorAll(".tag").forEach((tag) => {
-  tag.dataset.tone = tagTones[normalizeTag(tag.textContent)] || "neutral";
+  tag.dataset.tone = tag.dataset.tone || tagTones[normalizeTag(tag.textContent)] || "neutral";
 });
 
 themeButton.addEventListener("click", () => {
